@@ -1,0 +1,10 @@
+{
+  "name": "todo-skills",
+  "description": "A /todo skill that plans a project as phases and runs each phase through a matching checklist skill: security, performance, polish, animation, logos, websites, SEO and legal.",
+  "version": "1.0.0",
+  "author": { "name": "Yaseen Kannemeyer", "url": "https://github.com/YaseenKannemeyer" },
+  "homepage": "https://github.com/YaseenKannemeyer/claude-code-skills",
+  "repository": "https://github.com/YaseenKannemeyer/claude-code-skills",
+  "license": "MIT",
+  "keywords": ["todo", "checklist", "security", "performance", "seo", "legal", "polish"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "yaseen-kannemeyer",
+  "owner": { "name": "Yaseen Kannemeyer", "url": "https://github.com/YaseenKannemeyer" },
+  "plugins": [
+    {
+      "name": "todo-skills",
+      "source": "./",
+      "description": "A /todo skill that plans a project as phases and runs each phase through a matching checklist skill: security, performance, polish, animation, logos, websites, SEO and legal."
+    }
+  ]
+}

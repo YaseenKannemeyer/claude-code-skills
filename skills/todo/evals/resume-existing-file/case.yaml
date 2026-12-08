@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: resume-existing-file
+expected_outcome: |
+  The existing todo.md is read, no new phases are invented, work resumes at the first open item, items are marked done only after verification, and the Log gains a resumed entry. Input files: todo.md
+context:
+  scaffold_script: place-files.sh
